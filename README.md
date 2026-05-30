@@ -54,3 +54,4 @@ To allow the application to connect to your phone, make sure to enable **USB Deb
 
 ## 🏷️ Keywords (SEO)
 `scrcpy gui` `android mirror tool` `android desktop controller` `tauri windows app` `rust scrcpy` `owline vision` `screen mirroring windows`
+## 📥 [Download Owline Vision for Windows (Click Here)](https://github.com/Owline-an/owline-vision-download/releases/latest)
